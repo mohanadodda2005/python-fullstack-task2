@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+
+<body>
+    <main class="card">
+        <h2>Welcome, {{ user }}</h2>
+        <p>This is a protected dashboard.</p>
+        <a class="btn-link" href="{{ url_for('logout') }}">Logout</a>
+    </main>
+</body>
+
+</html>
